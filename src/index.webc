@@ -14,7 +14,7 @@ summary:
     & [theater](/theater/)
     & [web stuff](/web/).
     These days, I'm also into
-    [pottery](/pottery/)
+    [pottery](https://art.miriamsuzanne.com/)
     and _yarn_
     and _mechanical clocks_.
   - >
@@ -75,11 +75,21 @@ merch:
 
 <!-- intro -->
 
-<template webc:type="11ty" 11ty:type="md">
-  **Note**: This re-design sat in a folder untouched
-  for over a year,
-  blocked by an obscure technical issue.
-  It might still be broken,
-  but the under-construction stripes up top
-  excuse me from all responsibility.
-</template>
+<figure>
+  <media-gallery
+    :@from-data="([{
+      img: 'art/pottery/2026/dots.jpg',
+      alt: `
+        A stack of white cups
+        with colorful polka-dots
+        creating subtle pride flags.`,
+      url: 'https://art.miriamsuzanne.com/',
+    }])"
+  ></media-gallery>
+  <figcaption>
+    I don't post here often,
+    because I'd rather be
+    <a href="https://art.miriamsuzanne.com/">
+      in the pottery studio</a>.
+  </figcaption>
+</figure>

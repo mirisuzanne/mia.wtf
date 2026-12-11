@@ -13,44 +13,23 @@ hero:
     and grooved texture around the bare clay base,
     then a frosty white glaze at the rim and inside --
     and notches cut out for chopsticks.
-pots:
-  - img: art/pottery/bowls-bw.jpg
-    at: https://art.miriamsuzanne.com/
-    alt: >
-      Two stacks of large black-clay ramen bowls
-      with a deep foot
-      and grooved texture around the bare clay base,
-      then a frosty white glaze at the rim and inside --
-      and notches cut out for chopsticks.
-  - img: art/pottery/ice-jar.jpg
-    at: https://art.miriamsuzanne.com/product/lidded-jar-winter-woods
-    alt: >
-      A small jar with a slightly wide base
-      and angular walls sloping in slightly
 ---
 
-There is no boundary between art and craft,
-I enjoy making _fine objects_ that people interact with.
+There is no boundary between art and craft.
+I enjoy making
+[objects that people interact with](https://art.miriamsuzanne.com/).
 
 <!-- intro -->
 
-Sometimes pieces are available
-<a href="https://art.miriamsuzanne.com/">in my shop</a>,
-and announcements go out to
-<a href="https://buttondown.com/MiaCulpa">my newsletter</a> --
-or you can
-<a href="/contact/">reach out</a>
-any time for commissions.
-
 <figure>
   <media-gallery
-    :@from-data="pots"
+    :@from-data="([{
+      img: this.hero.src,
+      alt: this.hero.alt,
+    }])"
   ></media-gallery>
   <figcaption>
-    A few of my 2025 favorites.
+    Check out
+    <a href="https://art.miriamsuzanne.com/">my online shop</a>
   </figcaption>
 </figure>
-
-I really should post more pictures (and videos) here.
-Now that I have the new site in place,
-I'll start working on those details.
