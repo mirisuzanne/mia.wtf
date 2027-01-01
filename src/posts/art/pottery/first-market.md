@@ -302,7 +302,7 @@ my work more easily.
 If you're interested in updates
 on my pottery or other creations,
 sign up for my new
-'[Mia Culpa](https://email.miriamsuzanne.com)' newsletter.
+'[Mia Culpa](https://buttondown.com/MiaCulpa/)' newsletter.
 It will be rarely used,
 but give you first access
 when I do have something new to show,
