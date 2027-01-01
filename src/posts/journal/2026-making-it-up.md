@@ -14,12 +14,15 @@ gallery:
     and then smooth walls sloping gently in,
     and a subtle groove offsetting the rim.
   url: https://art.miriamsuzanne.com/product/pottery/tumblers/small/dots/
-- img: 2026/P1020410.jpg
+- img: 2026/P1020824.jpg
   alt: >
-    Short classic mugs
-    with a flat base and gentle angle in towards the lip.
-    The glaze is a speckled cream.
-    The handles are clean semi-circles that disappear into the sides.
+    Tall cylindrical porcelain jar
+    glowing warmly from the inside --
+    with light pouring out the top,
+    where the lid has been removed.
+    The word light is handwritten on the side
+    with a blue inlay
+    and playful slab serif lettering.
   url: https://art.miriamsuzanne.com/commission/
 - img: 2026/P1020631.jpg
   alt: >
