@@ -1,0 +1,39 @@
+<img
+  webc:if="item.img"
+  webc:is="u-img"
+  :src="item.img"
+  :alt="item.alt"
+  :data-span="item.span"
+>
+<lite-youtube
+  webc:if="item.youtube"
+  :videoid="item.youtube"
+>
+  <a :href="`https://youtube.com/watch?v=${item.youtube}`" class="lyt-playbtn" title="Play Video">
+    <span class="lyt-visually-hidden">Play Video:
+      <span webc:if="item.title" webc:nokeep @text="item.title"></span>
+    </span>
+  </a>
+</lite-youtube>
+<iframe
+  webc:if="item.iframe"
+  webc:is="ratio-frame"
+  :src="item.iframe"
+  :width="item.width || 560"
+  :height="item.height || 315"
+  :data-span="item.span"
+  frameborder="0"
+></iframe>
+<div webc:if="item.audio">
+  <audio
+    :src="item.audio"
+    :data-span="item.span"
+    controls
+  ></audio>
+</div>
+<video
+  webc:if="item.video"
+  :src="item.video"
+  :data-span="item.span"
+  controls
+></video>
