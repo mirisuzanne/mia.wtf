@@ -1,10 +1,10 @@
 <script webc:setup>
   export const ogImgSrc = async (data) => {
-    const img = await imgSrc(data.hero?.src || data.site.og.src);
+    const img = await imgSrc(data.hero?.src || data.og?.src);
     return `${data.baseURL}${img}`;
   }
 
-  export const ogImgAlt = (data) => data.hero?.alt || data.site.og.alt;
+  export const ogImgAlt = (data) => data.hero?.alt || data.og?.alt;
 </script>
 
 <meta property="og:type" content="website" />

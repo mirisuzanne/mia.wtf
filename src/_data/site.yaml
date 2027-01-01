@@ -6,10 +6,3 @@ author: Miriam Eric Suzanne
 language: en
 domain: www.miriamsuzanne.com
 feed: /feed.xml
-og:
-  src: _site/og.jpg
-  alt: >
-    Mia in sepia looking side-eye
-    like what-the-fuck,
-    with an overlay of her M stamp
-    and miriamSuzanne.com

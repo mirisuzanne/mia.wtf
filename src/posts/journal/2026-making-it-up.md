@@ -3,6 +3,14 @@ templateEngineOverride: webc
 title: Making it up as I go
 sub: But never ceding utopia
 date: 2027-01-01
+og:
+  src: 2026/carly-mug.jpg
+  alt: >
+    A simple handmade mug,
+    white glaze and a few splatters of green wash
+    over brown clay.
+    The handle is thin and precise,
+    and the lip has a subtle rounded inset.
 gallery:
 - img: 2026/IMG_3937.jpg
   span: full
@@ -92,8 +100,8 @@ drinking rooibos from this
     <a href="https://www.instagram.com/carlycorinne_/">
       <img
         webc:is="u-img"
-        src="2026/carly-mug.jpg"
-        alt="A simple handmade mug, white glaze and a few splatters of green wash over brown clay. The handle is thin and precise, and the lip has a subtle rounded inset."
+        :src="og.src"
+        :alt="og.alt"
       >
     </a>
   </media-gallery>
